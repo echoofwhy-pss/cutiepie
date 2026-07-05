@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Every Little Piece of My Heart</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Aurora Sky Background (persists through whole page) -->
+<div class="sky" aria-hidden="true">
+  <div class="aurora aurora-1"></div>
+  <div class="aurora aurora-2"></div>
+  <div class="aurora aurora-3"></div>
+  <canvas id="starfield"></canvas>
+  <div id="particles"></div>
+  <div id="petals"></div>
+  <div class="moon"></div>
+</div>
+
+<!-- Cursor heart -->
+<div id="cursor-heart" aria-hidden="true">💗</div>
+
+<!-- Floating music button -->
+<button id="music-toggle" aria-label="Toggle music">
+  <span class="music-icon">♪</span>
+  <span class="music-rings"></span>
+</button>
+<audio id="bg-audio" loop preload="auto">
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- progress thread -->
+<div class="progress-thread"><div class="progress-fill" id="progressFill"></div></div>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">a quiet aurora, just for you</p>
+    <h1 class="typewriter" id="heroType"></h1>
+    <button class="btn-glow" id="openHeart">Open My Heart <span class="heart-inline">💗</span></button>
+  </div>
+  <div class="scroll-hint">
+    <span></span>
+  </div>
+</section>
+
+<!-- ============ SECTION 1 : This is me ============ -->
+<section class="page" id="section-1">
+  <div class="page-inner glass fade-el">
+    <p class="chapter">chapter one</p>
+    <h2 class="script-title">This is me</h2>
+   <div class="soft-lines">
+  <p class="fade-el">I fall asleep with too many thoughts.</p>
+  <p class="fade-el">I laugh before I finish my sentences.</p>
+  <p class="fade-el">I cry over little things.</p>
+  <p class="fade-el">I get attached to little moments.</p>
+  <p class="fade-el">I care more than I let people know.</p>
+  <p class="fade-el">I believe love is in the small things.</p>
+   <p class="fade-el">And yes, one more thing...</p>
+      <p class="fade-el">This is me—</p>
+      <p class="fade-el">the one who loves you,</p>
+      <p class="fade-el">who will love you</p>
+      <p class="fade-el">to the moon and back,</p>
+      <p class="fade-el spacer-line">forever.</p>
+  <p class="fade-el emphasis">Perfectly imperfect.</p>
+</div>
+  </div>
+</section>
+
+<!-- ============ SECTION 2 : Loving me ============ -->
+
+<section class="page alt" id="section-2">
+  <div class="page-inner glass fade-el">
+
+<p class="chapter">chapter two</p>
+
+<h2 class="script-title">loving me</h2>
+
+<div class="soft-lines">
+
+  <p class="fade-el">Love me in the little moments.</p>
+
+  <p class="fade-el">The ones most people don't notice.</p>
+
+  <p class="fade-el spacer-line">Remember the things that make me smile.</p>
+
+  <p class="fade-el">Stay curious about my little world.</p>
+
+  <p class="fade-el">Laugh at my terrible jokes.</p>
+
+  <p class="fade-el">Walk beside me, even if we don't say a word.</p>
+
+  <p class="fade-el spacer-line">Be patient with my overthinking.</p>
+
+  <p class="fade-el">Hold me a little closer when life feels heavy.</p>
+
+  <p class="fade-el">Choose understanding before assumptions.</p>
+
+  <p class="fade-el spacer-line">Make me feel safe enough</p>
+
+  <p class="fade-el">to be every version of myself—</p>
+
+  <p class="fade-el">the happy one,</p>
+
+  <p class="fade-el">the dramatic one,</p>
+
+  <p class="fade-el">the quiet one,</p>
+
+  <p class="fade-el">and the one who cries over the smallest things.</p>
+
+  <p class="fade-el spacer-line emphasis">Because to me...</p>
+
+  <p class="fade-el emphasis">love has never been about perfection.</p>
+
+  <p class="fade-el emphasis">It's about feeling like home.</p>
+
+</div>
+
+  </div>
+</section>
+
+
+<!-- ============ SECTION 3 : Little Pieces of My Heart ============ -->
+<section class="page" id="section-3">
+  <div class="section-heading fade-el">
+    <p class="chapter">chapter three</p>
+    
+    <h2 class="script-title">Little Pieces of My Heart</h2>
+
+<div class="cards-grid">
+
+<div class="mini-card fade-el">
+<p>Hold my hand.</p>
+<p>Even when we're saying nothing.</p>
+</div>
+
+<div class="mini-card fade-el">
+<p>Walk with me.</p>
+<p>The stars always listen better.</p>
+</div>
+
+<div class="mini-card fade-el">
+<p>Remember the little things.</p>
+<p>They mean the biggest things to me.</p>
+</div>
+
+<div class="mini-card fade-el">
+<p>Let's get ice cream.</p>
+<p>Even when it's freezing outside.</p>
+</div>
+
+<div class="mini-card fade-el">
+<p>Dance with me.</p>
+<p>Even if the kitchen is our only stage.</p>
+</div>
+
+<div class="mini-card fade-el">
+<p>Laugh with me.</p>
+<p>Until our stomachs hurt.</p>
+</div>
+
+<div class="mini-card fade-el">
+<p>Let's chase sunsets.</p>
+<p>And collect skies instead of souvenirs.</p>
+</div>
+
+<div class="mini-card fade-el">
+<p>Travel with me.</p>
+<p>I want memories more than destinations.</p>
+</div>
+
+<div class="mini-card fade-el">
+<p>Stay a little longer.</p>
+<p>Goodbyes were never my favorite.</p>
+</div>
+
+<div class="mini-card fade-el">
+<p>Notice me.</p>
+<p>Even when I don't ask you to.</p>
+</div>
+
+<div class="mini-card fade-el">
+<p>Tell me about your day.</p>
+<p>I want to know your little world too.</p>
+</div>
+
+<div class="mini-card fade-el">
+<p>Choose us.</p>
+<p>Over pride. Every time.</p>
+</div>
+
+<div class="mini-card fade-el">
+<p>Let me be dramatic.</p>
+<p>I'll make you laugh five minutes later.</p>
+</div>
+
+<div class="mini-card fade-el">
+<p>Love me softly.</p>
+<p>I'll love you endlessly.</p>
+</div>
+
+</div>
+
+  </div>
+</section>
+
+<!-- ============ SECTION 4 : Polaroids ============ -->
+<section class="page alt" id="section-4">
+  <div class="section-heading fade-el">
+    <p class="chapter">chapter four</p>
+    <h2 class="script-title">Pieces We Haven't Made Yet</h2>
+  </div>
+  <div class="polaroid-row">
+    <div class="polaroid fade-el">
+      <div class="polaroid-inner">
+        <div class="polaroid-front">
+          <div class="polaroid-photo ph1">
+            <svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+              <defs>
+                <linearGradient id="skyAurora" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#1b1436"/>
+                  <stop offset="55%" stop-color="#2c1f4a"/>
+                  <stop offset="100%" stop-color="#3a2a52"/>
+                </linearGradient>
+                <linearGradient id="auroraBand1" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#9EFFC7" stop-opacity="0"/>
+                  <stop offset="50%" stop-color="#9EFFC7" stop-opacity="0.55"/>
+                  <stop offset="100%" stop-color="#9EFFC7" stop-opacity="0"/>
+                </linearGradient>
+                <linearGradient id="auroraBand2" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#F7A8D8" stop-opacity="0"/>
+                  <stop offset="50%" stop-color="#F7A8D8" stop-opacity="0.5"/>
+                  <stop offset="100%" stop-color="#F7A8D8" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <rect width="300" height="220" fill="url(#skyAurora)"/>
+              <path d="M0,60 Q75,20 150,55 T300,45 L300,110 Q220,150 150,105 T0,130 Z" fill="url(#auroraBand1)"/>
+              <path d="M0,90 Q90,50 180,90 T300,80 L300,150 Q210,180 120,140 T0,160 Z" fill="url(#auroraBand2)"/>
+              <circle cx="40" cy="30" r="1.4" fill="#fff" opacity="0.8"/>
+              <circle cx="90" cy="18" r="1" fill="#fff" opacity="0.6"/>
+              <circle cx="230" cy="25" r="1.6" fill="#fff" opacity="0.9"/>
+              <circle cx="265" cy="45" r="1" fill="#fff" opacity="0.5"/>
+              <circle cx="140" cy="15" r="1.2" fill="#fff" opacity="0.7"/>
+              <path d="M0,190 Q60,170 130,185 Q200,198 300,180 L300,220 L0,220 Z" fill="#120e24"/>
+              <g fill="#0d0a1c">
+                <path d="M138,182 q3,-14 8,-14 q2,0 3,4 q1,-3 3,-3 q3,0 5,12 q1,3 -1,4 q-3,1 -4,-3 q-1,4 -3,4 q-2,0 -3,-4 q-1,4 -4,3 q-3,-1 -4,-3 Z"/>
+              </g>
+            </svg>
+          </div>
+          <p class="polaroid-caption">someday, us watching Northen lights.</p>
+        </div>
+        <div class="polaroid-back">
+          <p> If love had a color,
+it would be the Northern Lights—
+quiet, breathtaking,
+and impossible to forget.</p>
+        </div>
+      </div>
+    </div>
+    <div class="polaroid fade-el">
+      <div class="polaroid-inner">
+        <div class="polaroid-front">
+          <div class="polaroid-photo ph2">
+            <svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+              <defs>
+                <linearGradient id="parisSky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#FFD9E8"/>
+                  <stop offset="45%" stop-color="#FBB8D2"/>
+                  <stop offset="100%" stop-color="#F79EC0"/>
+                </linearGradient>
+              </defs>
+              <rect width="300" height="220" fill="url(#parisSky)"/>
+              <circle cx="230" cy="60" r="34" fill="#fff6ea" opacity="0.85"/>
+              <g fill="#7a4a63" opacity="0.9">
+                <rect x="140" y="120" width="6" height="50"/>
+                <rect x="154" y="120" width="6" height="50"/>
+                <path d="M137,120 L163,120 L157,95 L143,95 Z"/>
+                <path d="M144,95 L156,95 L152,70 L148,70 Z"/>
+                <rect x="146" y="60" width="8" height="12"/>
+                <path d="M132,170 L168,170 L162,150 L138,150 Z"/>
+              </g>
+              <path d="M0,190 L300,190 L300,220 L0,220 Z" fill="#8a5570" opacity="0.5"/>
+              <g fill="#3a2230">
+                <path d="M96,180 q3,-15 8,-15 q2,0 3,4 q1,-3 3,-3 q3,0 5,13 q1,3 -1,4 q-3,1 -4,-3 q-1,4 -3,4 q-2,0 -3,-4 q-1,4 -4,3 q-3,-1 -4,-3 Z"/>
+              </g>
+            </svg>
+          </div>
+          <p class="polaroid-caption">next trip: Paris</p>
+        </div>
+        <div class="polaroid-back">
+          <p>They call Paris the City of Love.
+I'd rather call it the city where I fell in love with you all over again.Paris was always on my bucket list.
+Then I met you,
+and suddenly the destination mattered less than the company.</p>
+        </div>
+      </div>
+    </div>
+    <div class="polaroid fade-el">
+      <div class="polaroid-inner">
+        <div class="polaroid-front">
+          <div class="polaroid-photo ph3">
+            <svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+              <defs>
+                <linearGradient id="faroeSky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#EAD7FF"/>
+                  <stop offset="60%" stop-color="#D8B4FE"/>
+                  <stop offset="100%" stop-color="#B695D9"/>
+                </linearGradient>
+                <linearGradient id="faroeSea" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#8b7bb5"/>
+                  <stop offset="100%" stop-color="#5f4f82"/>
+                </linearGradient>
+              </defs>
+              <rect width="300" height="220" fill="url(#faroeSky)"/>
+              <rect y="150" width="300" height="70" fill="url(#faroeSea)"/>
+              <path d="M0,160 Q40,110 90,140 Q140,105 190,145 Q240,110 300,150 L300,220 L0,220 Z" fill="#4a3f63"/>
+              <path d="M0,175 Q60,150 130,170 Q200,150 300,172 L300,220 L0,220 Z" fill="#3a3050"/>
+              <g fill="#2a2140">
+                <path d="M118,158 q3,-13 8,-13 q2,0 3,4 q1,-3 3,-3 q3,0 5,11 q1,3 -1,4 q-3,1 -4,-3 q-1,4 -3,4 q-2,0 -3,-4 q-1,4 -4,3 q-3,-1 -4,-3 Z"/>
+              </g>
+              <circle cx="235" cy="45" r="4" fill="#fff" opacity="0.9"/>
+              <circle cx="60" cy="35" r="2" fill="#fff" opacity="0.7"/>
+            </svg>
+          </div>
+          <p class="polaroid-caption">golden hour: Faroe Islands</p>
+        </div>
+        <div class="polaroid-back">
+          <p>If the world ever becomes too loud,
+let's disappear to the Faroe Islands
+where the wind speaks softer than people ever could.The cliffs of the Faroe Islands stand against every storm.
+I hope our love learns to do the same.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="hint-text fade-el">tap a memory to turn it over</p>
+</section>
+
+<!-- ============ SECTION 5 : For You ============ -->
+<section class="page" id="section-5">
+  <div class="page-inner glass fade-el">
+    <!-- <p class="chapter">chapter five</p>
+    <h2 class="script-title">For You</h2>
+    <div class="soft-lines">
+      <p class="fade-el">Your fears have written stories</p>
+      <p class="fade-el">my heart never told.</p>
+      <p class="fade-el spacer-line">If one day I stop loving you,</p>
+      <p class="fade-el">you'll hear it from me.</p>
+      <p class="fade-el emphasis">Never from your anxiety.</p>
+      <p class="fade-el spacer-line">Please don't let fear</p>
+      <p class="fade-el">speak louder than my actions.</p>
+      <p class="fade-el emphasis">I still choose you.</p>
+      <p class="fade-el emphasis">Every day.</p> -->
+      <p class="chapter">chapter five</p>
+
+<h2 class="script-title">For You</h2>
+
+<div class="soft-lines">
+
+<p class="fade-el">My love...</p>
+
+<p class="fade-el">I know your mind gets a little too loud sometimes.</p>
+
+<p class="fade-el">It tells you stories</p>
+
+<p class="fade-el">that my heart has never written.</p>
+
+<p class="fade-el spacer-line">So let me write the truth instead.</p>
+
+<p class="fade-el emphasis">I'm not going anywhere.</p>
+
+<p class="fade-el">Not because life will always be easy,</p>
+
+<p class="fade-el">but because you're worth choosing,</p>
+
+<p class="fade-el">even on the difficult days.</p>
+
+<p class="fade-el spacer-line">If life gets heavy,</p>
+
+<p class="fade-el">we'll carry it together.</p>
+
+<p class="fade-el">If you stumble,</p>
+
+<p class="fade-el">I'll be right there beside you.</p>
+
+<p class="fade-el">If your world feels too loud,</p>
+
+<p class="fade-el">come hold my hand.</p>
+
+<p class="fade-el spacer-line">Please don't be afraid</p>
+
+<p class="fade-el">that one day I'll wake up</p>
+
+<p class="fade-el">and stop loving you.</p>
+
+<p class="fade-el">Love isn't something</p>
+
+<p class="fade-el">I lose overnight.</p>
+
+<p class="fade-el spacer-line emphasis">So whenever your anxiety whispers,</p>
+
+<p class="fade-el emphasis">listen to me instead.</p>
+
+<p class="fade-el emphasis">I'm here.</p>
+
+<p class="fade-el emphasis">I'm still choosing you.</p>
+
+<p class="fade-el emphasis">And I'll keep choosing you,</p>
+
+<p class="fade-el emphasis">through every high, every low,</p>
+
+<p class="fade-el emphasis">every ordinary day in between. 💗</p>
+
+</div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 6 : When life gets heavy ============ -->
+<section class="page alt" id="section-6">
+  <div class="page-inner glass fade-el">
+    <p class="chapter">chapter six</p>
+    <h2 class="script-title">When Life Gets Heavy</h2>
+    <div class="soft-lines">
+      <!-- <p class="fade-el">Patience. Healing. Growth.</p>
+      <p class="fade-el">Even the quiet anger.</p>
+      <p class="fade-el">Even the overthinking.</p>
+      <p class="fade-el spacer-line emphasis">I'll always cheer for the version of you that chooses peace.</p>
+      <p class="fade-el emphasis">We're a team.</p> -->
+     
+
+<p class="fade-el">I know some days feel louder than others.</p>
+
+<p class="fade-el">Your mind races.</p>
+
+<p class="fade-el">Your heart gets tired.</p>
+
+<p class="fade-el">And suddenly everything feels bigger than it really is.</p>
+
+<p class="fade-el spacer-line">When that happens...</p>
+
+<p class="fade-el">Take my hand.</p>
+
+<p class="fade-el">Breathe with me.</p>
+
+<p class="fade-el emphasis">We don't have to figure out forever today.</p>
+
+<p class="fade-el emphasis">We'll take it one little step at a time.</p>
+
+<p class="fade-el">You don't have to carry every storm alone anymore.</p>
+
+<p class="fade-el emphasis">You've got me.</p>
+
+      <p class="fade-el emphasis">I'll hold your hand while you figure things out.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 7 : Sealed Letter ============ -->
+<section class="page" id="section-7">
+  <div class="section-heading fade-el">
+    <p class="chapter">chapter seven</p>
+    <h2 class="script-title">A Letter, Sealed With Everything</h2>
+  </div>
+  <div class="envelope-wrap fade-el">
+    <div class="envelope" id="envelope">
+      <div class="envelope-back"></div>
+      <div class="envelope-flap"></div>
+      <button class="envelope-seal" id="envelopeSeal" aria-label="Open the letter">💗</button>
+    </div>
+    <p class="hint-text">tap the seal to open</p>
+  </div>
+</section>
+
+<!-- Fullscreen letter modal -->
+<div class="letter-modal" id="letterModal">
+  <div class="letter-modal-backdrop" id="letterBackdrop"></div>
+  <div class="letter-modal-card">
+    <button class="letter-close" id="letterClose" aria-label="Close letter">✕</button>
+    <div class="letter-paper" id="letterPaper">
+      <!-- <p>My love,</p>
+      <p>If you're reading this, it means you found your way here — to the quietest, most honest part of me.</p>
+      <p>I wanted to write you something that isn't loud or perfect. Just true.</p>
+      <p>You are the softest kind of safe I've ever known. The kind that doesn't ask me to be smaller, or louder, or anyone other than exactly who I am.</p>
+      <p>I know some days feel heavier than others. I know your mind sometimes tells you things my heart never would. But I'm here. Under every aurora, on every ordinary Tuesday, I'm choosing you.</p>
+      <p>Thank you for being the calm in my chaos, and the reason my chaos feels beautiful anyway.</p>
+      <p class="letter-sign">Always yours,<br>your dramatic girl 💗</p>
+    </div> -->
+    <p>My love,</p>
+
+<p>If you found this little corner of my heart... then welcome home.</p>
+
+<p>I don't think I'll ever be the easiest person to love. I cry over tiny things, laugh at my own jokes, become dramatic over absolutely nothing, and somehow manage to overthink before you can even finish your sentence.</p>
+
+<p>But if there's one thing you'll never have to overthink... it's my love for you.</p>
+
+<p>I know your mind gets loud sometimes. I know it convinces you that one day I'll lose interest, that I'll stop choosing us. So let me say this in the clearest way I know how...</p>
+
+<p>I choose you.</p>
+
+<p>Not just on the easy days. Not just when we're laughing. I choose you on the quiet days, the difficult days, the ordinary days, and every little day in between.</p>
+
+<p>Please don't let your fears write stories that I've never written. Look at my love, not your anxiety.</p>
+
+<p>We'll grow together. We'll learn together. We'll mess up sometimes, laugh about it later, and keep choosing each other anyway.</p>
+
+<p>So whenever your heart feels heavy, come back here. Read these words again. I'll still be here... probably waiting with another terrible joke and way too much love to give.</p>
+
+<p class="letter-sign">Forever choosing you,<br>your dramatic girl 💗</p>
+</div>
+  </div>
+</div>
+
+<!-- ============ SECTION 8 : Will you leave me ============ -->
+<section class="page alt" id="section-8">
+  <div class="page-inner glass fade-el center-text">
+    <p class="chapter">chapter eight</p>
+    <h2 class="script-title">One Silly Question</h2>
+    <p class="question-text">Will you leave me?</p>
+    <div class="button-arena" id="buttonArena">
+      <button class="btn-no" id="btnNo">No</button>
+      <button class="btn-yes" id="btnYes">Yes</button>
+    </div>
+    <p class="reveal-text" id="revealAnswer">I wasn't planning on leaving anyway. 💗</p>
+  </div>
+</section>
+
+<!-- ============ SECTION 9 : Hidden secrets (scattered through page via JS) ============ -->
+
+<!-- ============ FINAL SECTION ============ -->
+<section class="finale" id="finale">
+  <div class="finale-sky">
+    <canvas id="finaleStars"></canvas>
+    <div class="finale-moon"></div>
+    <div id="finaleHearts"></div>
+  </div>
+  <div class="finale-content">
+    <h2 class="typewriter" id="finaleType"></h2>
+    <p class="signature-line">Forever your dramatic girl. 💕</p>
+  </div>
+</section>
+
+<div id="secretNote" class="secret-note">
+  <p id="secretNoteText"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
